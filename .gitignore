@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Logs
+logs/
+*.log
+token_log.jsonl
+token_log_car.jsonl
+
+# Data
+dataset/
+!dataset/*.py
+augmented_images/
+*.csv
+*.json
+
+# Output
+evaluation_results.csv

@@ -1,0 +1,15 @@
+trainer:
+  algorithm: "apo"  # หรือ "baseline", "verl"
+  learning_rate: 0.0001
+  batch_size: 32
+  num_epochs: 10
+  max_rollouts: 10
+  n_runners: 1
+
+store:
+  type: "local"
+  path: "./lightning_store"
+
+agent:
+  model: "llama-3.3-70b-versatile"
+  temperature: 0.7
